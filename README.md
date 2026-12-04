@@ -1,4 +1,4 @@
-<h1><img src="assets/banner.webp" alt="Krablante" width="1536" height="424"></h1>
+<h1><img src="assets/danylo-divnych.webp" alt="Danylo Divnych" width="1536" height="424"></h1>
 
 **Software engineer · Android, desktop & full-stack web**
 
