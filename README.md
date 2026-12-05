@@ -9,7 +9,6 @@ I build Android and desktop apps with Kotlin and Rust. On the web, I work across
 <p>
   <a href="https://djnagibator.lol/"><img src="assets/articles.png" width="91" height="36" alt="Articles"></a>
   <a href="https://djnagibator.lol/snippets/"><img src="assets/snippets.png" width="95" height="36" alt="Prompt snippets"></a>
-  <a href="https://djnagibator.lol/arc-refer/"><img src="assets/arc-refer.png" width="97" height="36" alt="arc-refer architecture references"></a>
 </p>
 
 ## Selected projects
